@@ -1,6 +1,94 @@
 {
- "generatedAt": "2026-10-21T16:46:43.237Z",
+ "generatedAt": "2026-12-01T23:49:42.416Z",
  "logs": [
+  {
+   "path": "BotB/Elims/akit_26-11-07_19-52-44_nhalt_e1.wpilog",
+   "file": "logs/BotB/Elims/akit_26-11-07_19-52-44_nhalt_e1.wpilog.gz",
+   "encoding": "gzip",
+   "size": 60915712,
+   "compressedSize": 24838185,
+   "date": "2026-11-07T19:52:44Z"
+  },
+  {
+   "path": "BotB/Elims/akit_26-11-07_21-25-14_nhalt_e10.wpilog",
+   "file": "logs/BotB/Elims/akit_26-11-07_21-25-14_nhalt_e10.wpilog.gz",
+   "encoding": "gzip",
+   "size": 109993984,
+   "compressedSize": 41323060,
+   "date": "2026-11-07T21:25:14Z"
+  },
+  {
+   "path": "BotB/Elims/akit_26-11-07_21-58-30_nhalt_e12.wpilog",
+   "file": "logs/BotB/Elims/akit_26-11-07_21-58-30_nhalt_e12.wpilog.gz",
+   "encoding": "gzip",
+   "size": 70893568,
+   "compressedSize": 28240060,
+   "date": "2026-11-07T21:58:30Z"
+  },
+  {
+   "path": "BotB/Quals/akit_26-11-07_13-54-24_nhalt_q1.wpilog",
+   "file": "logs/BotB/Quals/akit_26-11-07_13-54-24_nhalt_q1.wpilog.gz",
+   "encoding": "gzip",
+   "size": 3530752,
+   "compressedSize": 850332,
+   "date": "2026-11-07T13:54:24Z"
+  },
+  {
+   "path": "BotB/Quals/akit_26-11-07_13-55-35_nhalt_q1.wpilog",
+   "file": "logs/BotB/Quals/akit_26-11-07_13-55-35_nhalt_q1.wpilog.gz",
+   "encoding": "gzip",
+   "size": 73400320,
+   "compressedSize": 28876820,
+   "date": "2026-11-07T13:55:35Z"
+  },
+  {
+   "path": "BotB/Quals/akit_26-11-07_16-19-33_nhalt_q15.wpilog",
+   "file": "logs/BotB/Quals/akit_26-11-07_16-19-33_nhalt_q15.wpilog.gz",
+   "encoding": "gzip",
+   "size": 57491456,
+   "compressedSize": 24121624,
+   "date": "2026-11-07T16:19:33Z"
+  },
+  {
+   "path": "BotB/Quals/akit_26-11-07_17-38-34_nhalt_q23.wpilog",
+   "file": "logs/BotB/Quals/akit_26-11-07_17-38-34_nhalt_q23.wpilog.gz",
+   "encoding": "gzip",
+   "size": 73760768,
+   "compressedSize": 28916835,
+   "date": "2026-11-07T17:38:34Z"
+  },
+  {
+   "path": "BotB/Quals/akit_26-11-07_18-28-14_nhalt_q23.wpilog",
+   "file": "logs/BotB/Quals/akit_26-11-07_18-28-14_nhalt_q23.wpilog.gz",
+   "encoding": "gzip",
+   "size": 73400320,
+   "compressedSize": 29712160,
+   "date": "2026-11-07T18:28:14Z"
+  },
+  {
+   "path": "BotB/Unknown/akit_26-11-07_18-42-09_nhalt_p0.wpilog",
+   "file": "logs/BotB/Unknown/akit_26-11-07_18-42-09_nhalt_p0.wpilog.gz",
+   "encoding": "gzip",
+   "size": 189038592,
+   "compressedSize": 54943797,
+   "date": "2026-11-07T18:42:09Z"
+  },
+  {
+   "path": "BotB/Unknown/akit_26-11-07_19-30-56_nhalt_p65372.wpilog",
+   "file": "logs/BotB/Unknown/akit_26-11-07_19-30-56_nhalt_p65372.wpilog.gz",
+   "encoding": "gzip",
+   "size": 8560640,
+   "compressedSize": 2342642,
+   "date": "2026-11-07T19:30:56Z"
+  },
+  {
+   "path": "BotB/Unknown/akit_26-11-07_20-29-54_nhalt_p0.wpilog",
+   "file": "logs/BotB/Unknown/akit_26-11-07_20-29-54_nhalt_p0.wpilog.gz",
+   "encoding": "gzip",
+   "size": 99655680,
+   "compressedSize": 37137944,
+   "date": "2026-11-07T20:29:54Z"
+  },
   {
    "path": "Champs-Hopper/Quals/akit_26-04-30_13-35-13_hopper_q5.wpilog",
    "file": "logs/Champs-Hopper/Quals/akit_26-04-30_13-35-13_hopper_q5.wpilog.gz",
